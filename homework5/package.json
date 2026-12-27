@@ -1,0 +1,8 @@
+{
+  "name":"product-catalog",
+  "private":true,
+  "type":"module",
+  "scripts":{"build":"tsc --noEmit && vite build","dev":"vite"},
+  "dependencies":{"react":"19.1.0","react-dom":"19.1.0","react-router-dom":"7.6.2"},
+  "devDependencies":{"@types/react":"19","@types/react-dom":"19","typescript":"5.8.3","vite":"6.4.3","@tailwindcss/vite":"4.1.10","tailwindcss":"4.1.10"}
+}
