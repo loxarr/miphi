@@ -1,0 +1,23 @@
+{
+  "dependencies": {
+    "@nestjs/common": "^11.2.15",
+    "@nestjs/core": "^11.2.15",
+    "@nestjs/platform-express": "^11.2.15",
+    "@types/node": "^22.20.8",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "concurrently": "^9.2.5",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "reflect-metadata": "^0.2.2",
+    "rxjs": "^7.8.2",
+    "typescript": "^5.9.3",
+    "vite": "^6.4.6"
+  },
+  "scripts": {
+    "build": "tsc && vite build --outDir dist/web",
+    "api": "tsc && node dist/server/main.js",
+    "web": "vite",
+    "dev": "concurrently \"npm:api\" \"npm:web\""
+  }
+}
