@@ -4,5 +4,7 @@ import App from './App'
 import './style.css'
 
 createRoot(document.getElementById('root')!).render(
-  <BrowserRouter><App /></BrowserRouter>
+  <BrowserRouter>
+    <App />
+  </BrowserRouter>,
 )
